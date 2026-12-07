@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["REPLACE_WITH_TEAM_ID.kr.onbom.hmt"],
+        "components": [
+          { "/": "/app/connect", "comment": "웹에서 만든 앱 연결 QR" }
+        ]
+      }
+    ]
+  }
+}
